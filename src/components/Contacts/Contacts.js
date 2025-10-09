@@ -210,7 +210,7 @@ function Contacts() {
                                     type='submit'
                                     className={classes.submitBtn}
                                 >
-                                 
+                                 Submit
                                 </button>
                             </div>
                         </form>

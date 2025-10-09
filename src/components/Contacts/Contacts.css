@@ -91,6 +91,8 @@
 
 .submit-btn button {
     border: none;
+    color: black;
+    font-family: var(--primaryFont);
     outline: none;
     width: 140px;
     height: 50px;
