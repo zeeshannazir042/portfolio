@@ -27,7 +27,7 @@ import { contactsData } from '../../data/contactsData';
 import './Contacts.css';
 
 function Contacts() {
-    
+
     const [open, setOpen] = useState(false);
 
     const [name, setName] = useState('');
@@ -143,9 +143,9 @@ function Contacts() {
             setOpen(true);
             return;
         }
-        
-      
-     
+
+
+
     };
 
     return (
@@ -210,7 +210,7 @@ function Contacts() {
                                     type='submit'
                                     className={classes.submitBtn}
                                 >
-                                 Submit
+                                    Submit
                                 </button>
                             </div>
                         </form>
@@ -237,9 +237,14 @@ function Contacts() {
                                     </React.Fragment>
                                 }
                                 style={{
+                                    color: theme.black,
                                     backgroundColor: theme.primary,
-                                    color: theme.secondary,
-                                    fontFamily: 'var(--primaryFont)',
+                                    transition: 'color 0.2s',
+                                    "&:hover": {
+                                        backgroundColor: theme.secondary,
+                                        color: theme.tertiary,
+                                        border: `3px solid ${theme.tertiary}`,
+                                    }
                                 }}
                                 message={errMsg}
                             />

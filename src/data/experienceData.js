@@ -9,21 +9,21 @@ export const experienceData = [
     {
         id: 2,
         company: 'Softelio. (Pakistan)',
-        jobtitle: 'Web Designer',
+        jobtitle: 'Web Developer',
         startYear: '2023',
         endYear: '2023'
     },
     {
         id: 3,
         company: 'IKESOFT Corporation. (Canada-Remote)',
-        jobtitle: 'Junior Frontend Developer',
+        jobtitle: 'Junior Web Developer',
         startYear: '2022',
         endYear: '2023'
     },
         {
         id: 4,
         company: 'Synergy-IT. (Pakistan)',
-        jobtitle: 'Software Testing (Intern)',
+        jobtitle: 'Web Development Internship',
         startYear: '2022',
         endYear: '2022'
     },

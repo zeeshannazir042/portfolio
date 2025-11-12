@@ -16,12 +16,13 @@ function Projects() {
     
     const useStyles = makeStyles(() => ({
         viewAllBtn : {
-            color: theme.tertiary, 
+            color: theme.black, 
             backgroundColor: theme.primary,
             transition: 'color 0.2s',
             "&:hover": {
-                color: theme.secondary, 
-                backgroundColor: theme.primary,
+               backgroundColor: theme.secondary,
+                color: theme.tertiary,
+                border: `3px solid ${theme.tertiary}`,
             }
         },
         viewArr : {
@@ -70,7 +71,7 @@ function Projects() {
                         {projectsData.length > 3 && (
                             <div className="projects--viewAll">
                                 <Link to="/projects">
-                                    <button className={classes.viewAllBtn}>
+                                    <button className={classes.viewAllBtn }>
                                         View All
                                         <HiArrowRight className={classes.viewArr} />
                                     </button>

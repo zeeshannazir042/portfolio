@@ -1,0 +1,25 @@
+<!--?xml version="1.0" encoding="UTF-8"?-->
+<svg width="600" height="160" viewBox="0 0 600 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleDesc">
+  <title id="titleDesc">Express.js logo</title>
+  <desc>Stylized text 'express' with a JS tag — neutral badge for web projects.</desc>
+
+  <!-- Transparent background -->
+  <rect width="100%" height="100%" fill="none"></rect>
+
+  <!-- "express" text -->
+  <g transform="translate(24,98)">
+    <text x="0" y="0" font-family="Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700" fill="#000" letter-spacing="-2">
+      express
+    </text>
+  </g>
+
+  <!-- JS badge -->
+  <g transform="translate(460,42)">
+    <rect x="0" y="0" width="116" height="76" rx="10" ry="10" fill="#F7DF1E"></rect>
+    <rect x="4" y="4" width="108" height="68" rx="8" ry="8" fill="none"></rect>
+    <text x="16" y="50" font-family="Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="700" fill="#000">JS</text>
+  </g>
+
+  <!-- subtle underline -->
+  <rect x="22" y="112" width="520" height="6" rx="3" fill="#111" opacity="0.08"></rect>
+</svg>
